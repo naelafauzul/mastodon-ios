@@ -59,13 +59,11 @@ platform :ios do
     )
   end
 
-  lane :build_tests do
-    destination = "platform=iOS Simulator,name=iPhone 18 Pro"
-    # Mastodon iOS Tests
+  lane :run_tests do
     scan(
-      build_for_testing: true,
-      destination: destination,
-      scheme: "Mastodon"
+      destination: "platform=iOS Simulator,name=iPhone 18 Pro",
+      scheme: "Mastodon",
+      skip_testing: ["MastodonUITests/MastodonUISnapshotTests"]
     )
   end
 
