@@ -39,10 +39,10 @@ Update devices
 
 
 
-### ios run_tests
+### ios build_tests
 
 ```sh
-[bundle exec] fastlane ios run_tests
+[bundle exec] fastlane ios build_tests
 ```
 
 
